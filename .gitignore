@@ -1,0 +1,6 @@
+# make.fun entry: never commit the kit or build outputs
+kit/
+*.tar.gz
+out/
+node_modules/
+.DS_Store
